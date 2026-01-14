@@ -1,0 +1,20 @@
+<!-- BLMI Icon Sprite -->
+<!-- This sprite contains SVG icons for the BLMI brand -->
+<!-- Currently includes the hexagon icon -->
+<!-- Add additional icons as needed -->
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <defs>
+    <!-- Hexagon Icon -->
+    <symbol id="blmi-hexagon" viewBox="0 0 100 87">
+      <!-- Hexagon icon SVG content should be added here -->
+      <!-- Reference: assets/icons/svg/Hex Only.svg -->
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Usage Example:
+<svg>
+  <use href="#blmi-hexagon"></use>
+</svg>
+-->

@@ -1,0 +1,22 @@
+{
+  "description": "Typography design tokens for BLMI brand",
+  "source": "../assets/typography/type-scale.json",
+  "fonts": {
+    "headline": {
+      "family": "Montserrat",
+      "reference": "See assets/typography/type-scale.json for complete font specifications"
+    },
+    "body": {
+      "family": "Mulish",
+      "reference": "See assets/typography/type-scale.json for complete font specifications"
+    }
+  },
+  "scale": {
+    "reference": "See assets/typography/type-scale.json for complete type scale including sizes, line heights, and weights"
+  },
+  "usage": {
+    "headline": "Use Montserrat for headlines and small caps",
+    "subtitle": "Use Mulish for subtitles",
+    "body": "Use Mulish for body copy"
+  }
+}

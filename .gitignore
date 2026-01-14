@@ -1,0 +1,56 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies (if npm package is added later)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+*.min.js
+*.min.css
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# PDF files (optional - uncomment if you don't want to track PDFs)
+# *.pdf
+
+# Large image files (optional - uncomment if you want to exclude large images)
+# *.psd
+# *.ai
+
+# Font files (optional - uncomment if fonts are large and should be downloaded separately)
+# *.ttf
+# *.otf
+# *.woff
+# *.woff2
+
+# Note: Logo files, color palettes, and documentation should be tracked in git

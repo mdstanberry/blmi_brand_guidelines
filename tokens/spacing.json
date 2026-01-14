@@ -1,0 +1,24 @@
+{
+  "description": "Spacing scale for BLMI brand design system",
+  "scale": {
+    "xs": "0.25rem",
+    "sm": "0.5rem",
+    "md": "1rem",
+    "lg": "1.5rem",
+    "xl": "2rem",
+    "2xl": "3rem",
+    "3xl": "4rem",
+    "4xl": "6rem"
+  },
+  "usage": {
+    "xs": "Tight spacing for related elements",
+    "sm": "Small spacing for grouped items",
+    "md": "Default spacing",
+    "lg": "Medium spacing between sections",
+    "xl": "Large spacing for major sections",
+    "2xl": "Extra large spacing",
+    "3xl": "Very large spacing",
+    "4xl": "Maximum spacing for major divisions"
+  },
+  "notes": "Spacing values are in rem units for scalability. 1rem typically equals 16px."
+}

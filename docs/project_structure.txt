@@ -1,0 +1,34 @@
+blmi-brand-guidelines/
+├── .cursor
+├── README.md
+├── CHANGELOG.md
+├── package.json                 # If distributing as npm package
+├── .gitignore
+├── docs/
+│   ├── brand-story.md
+│   ├── voice-and-tone.md
+│   └── usage-guidelines.md
+├── assets/
+│   ├── logos/
+│   │   ├── primary/
+│   │   ├── secondary/
+│   │   └── variations/
+│   ├── colors/
+│   │   └── palette.json
+│   ├── typography/
+│   │   ├── fonts/
+│   │   └── type-scale.json
+│   ├── icons/
+│   │   ├── svg/
+│   │   └── sprite.svg
+│   └── images/
+│       ├── photography/
+│       └── illustrations/
+├── templates/
+│   ├── presentations/
+│   ├── documents/
+│   └── social-media/
+└── tokens/
+    ├── colors.json
+    ├── spacing.json
+    └── typography.json

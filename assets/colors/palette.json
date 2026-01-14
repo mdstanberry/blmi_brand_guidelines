@@ -1,0 +1,49 @@
+{
+  "primary": {
+    "description": "Primary colors are core to our brand and support the tone/message of the materials being consumed",
+    "colors": [
+      {
+        "name": "Primary Color 1",
+        "cmyk": {
+          "c": 0,
+          "m": 0,
+          "y": 0,
+          "k": 0
+        },
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0
+        },
+        "hex": "#000000",
+        "note": "Color values should be extracted from Brand Guidelines PDF page 13"
+      }
+    ]
+  },
+  "secondary": {
+    "description": "Secondary colors are used in support of the primary colors. They can accent, highlight, and accelerate the primary colors",
+    "colors": [
+      {
+        "name": "Secondary Color 1",
+        "cmyk": {
+          "c": 0,
+          "m": 0,
+          "y": 0,
+          "k": 0
+        },
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0
+        },
+        "hex": "#000000",
+        "note": "Color values should be extracted from Brand Guidelines PDF page 13"
+      }
+    ]
+  },
+  "notes": {
+    "cmyk": "CMYK colors may appear different on screen, but will print a similar color to what is seen on screen. Use CMYK for print materials.",
+    "rgb": "RGB colors offer the highest available accuracy for digital uses. Use RGB for websites, social media, and digital applications.",
+    "usage": "IT'S IMPORTANT TO USE THE APPROPRIATE COLOR BREAKDOWNS FOR THEIR OUTPUT."
+  }
+}

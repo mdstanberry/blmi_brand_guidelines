@@ -1,0 +1,15 @@
+{
+  "description": "Color design tokens for BLMI brand",
+  "source": "../assets/colors/palette.json",
+  "primary": {
+    "reference": "See assets/colors/palette.json for primary color values"
+  },
+  "secondary": {
+    "reference": "See assets/colors/palette.json for secondary color values"
+  },
+  "usage": {
+    "cmyk": "Use CMYK values for print materials",
+    "rgb": "Use RGB values for digital applications",
+    "hex": "Use HEX values for web development"
+  }
+}

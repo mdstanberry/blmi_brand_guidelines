@@ -1,0 +1,88 @@
+{
+  "fonts": {
+    "headline": {
+      "family": "Montserrat",
+      "source": "https://fonts.google.com/specimen/Montserrat",
+      "usage": "Headlines and small caps subtitles",
+      "weights": ["400", "500", "600", "700"]
+    },
+    "subtitle": {
+      "family": "Mulish",
+      "source": "https://fonts.google.com/specimen/Mulish",
+      "usage": "Subtitles and secondary headings",
+      "weights": ["400", "500", "600", "700"]
+    },
+    "body": {
+      "family": "Mulish",
+      "source": "https://fonts.google.com/specimen/Mulish",
+      "usage": "Body copy and extended content",
+      "weights": ["400", "500", "600"]
+    }
+  },
+  "scale": {
+    "h1": {
+      "font": "Montserrat",
+      "size": "2.5rem",
+      "lineHeight": "1.2",
+      "weight": "700",
+      "usage": "Main page headlines"
+    },
+    "h2": {
+      "font": "Montserrat",
+      "size": "2rem",
+      "lineHeight": "1.3",
+      "weight": "600",
+      "usage": "Section headlines"
+    },
+    "h3": {
+      "font": "Montserrat",
+      "size": "1.75rem",
+      "lineHeight": "1.4",
+      "weight": "600",
+      "usage": "Subsection headlines"
+    },
+    "h4": {
+      "font": "Montserrat",
+      "size": "1.5rem",
+      "lineHeight": "1.4",
+      "weight": "600",
+      "usage": "Minor headlines"
+    },
+    "subtitle": {
+      "font": "Mulish",
+      "size": "1.25rem",
+      "lineHeight": "1.5",
+      "weight": "500",
+      "usage": "Subtitles and secondary headings"
+    },
+    "body": {
+      "font": "Mulish",
+      "size": "1rem",
+      "lineHeight": "1.6",
+      "weight": "400",
+      "usage": "Body copy and paragraphs"
+    },
+    "small": {
+      "font": "Mulish",
+      "size": "0.875rem",
+      "lineHeight": "1.5",
+      "weight": "400",
+      "usage": "Small text and captions"
+    },
+    "smallCaps": {
+      "font": "Montserrat",
+      "size": "0.875rem",
+      "lineHeight": "1.5",
+      "weight": "600",
+      "transform": "uppercase",
+      "letterSpacing": "0.05em",
+      "usage": "Small caps subtitles"
+    }
+  },
+  "notes": {
+    "headline": "Use Montserrat for all headline text",
+    "subtitle": "Use Mulish for subtitles and secondary headings",
+    "body": "Use Mulish for all body text, paragraphs, and extended content",
+    "smallCaps": "For small caps subtitles, use Montserrat in small caps style"
+  }
+}
